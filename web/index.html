@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102a43">
+    <title>Disaster Damage Assessment</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">DAMAGE INTELLIGENCE</p>
+        <h1>Disaster Damage Assessment</h1>
+        <p class="subtitle">SAR–Optical Fusion Based Emergency Management System</p>
+      </section>
+
+      <section class="selector" aria-labelledby="event-label">
+        <div class="selector-copy">
+          <label id="event-label" for="event-select">Select a disaster event</label>
+          <p>Review model assessments generated from paired Sentinel-1 and Sentinel-2 imagery.</p>
+        </div>
+        <div class="selector-controls">
+          <select id="event-select" aria-label="Disaster event" disabled>
+            <option>Loading events…</option>
+          </select>
+          <button id="analyse-button" type="button" disabled>
+            <span>Analyse Disaster</span><span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+      <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+      <section id="results" class="results" aria-live="polite"></section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

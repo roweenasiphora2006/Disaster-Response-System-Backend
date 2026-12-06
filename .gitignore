@@ -1,0 +1,60 @@
+# Ignore Python cache & virtual envs
+__pycache__/
+*.pyc
+*.pyo
+xbds12-env
+.venv
+.ruff_cache
+
+# Ignore logs & temp files
+*.log
+*.tmp
+*.out
+
+# Ignore data
+data/*
+!data/.gitkeep
+!src/data
+
+# Ignore logs
+logs/
+
+
+# Ignore common large or raw file types
+.ipynb_checkpoints
+*.csv
+*.json
+*.zip
+*.h5
+*.pth
+*.ckpt
+*.png
+*.tif
+*.jpg
+*.jpeg
+*.pt
+*egg-info
+!docs/*
+
+# Ignore IDE & OS-specific files
+.DS_Store
+.vscode/
+.idea/
+
+# Ignore credentials file
+.s5cfg
+
+# files used to export models on HuggingFace Hub
+hf_hub
+
+# Backend-local environment and generated runtime artifacts
+/backend/ml-env/
+/backend/cache/
+/backend/**/__pycache__/
+/backend/data/*.aux.xml
+/backend/data/*.state
+/backend/data/execution.log.txt
+/backend/data/mock_damage_output.geojson
+
+# The backend requires this small startup raster; override the global *.tif rule.
+!/backend/data/damage_map.tif
